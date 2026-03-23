@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+#name{
+   text-transform: uppercase;
+   color:rgb(61, 60, 60);
+   text-align: center;
+}
+header{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 20px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: white;
+}
+main{
+    margin-top: 100px;
+}
+.navbar{
+  display: flex;
+  gap: 30px;
+  padding: 10px;
+  font-size: 20px;
+}
+.navbar ul li{
+    display: flex;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color:black;
+    transition: 0.3s ease;
+}
+.navbar ul li a:hover{
+   color: rgb(240, 84, 84);
+   text-decoration: underline;
+}
+.navbar.active{
+    left: 0;
+}
+
+/***********section principale**********/
+.titre{
+    padding-bottom: 50px;
+    font-size: 25px;
+    text-align: center;
+    text-transform: uppercase;
+    padding: 20px;
+    margin: 10 auto 0;
+}
+.image-sect{
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+    border-radius: 50px;
+   align-items: center;
+}
+.text{
+    text-align: center;
+    padding: 50px;
+}
+.titre::after{
+    content:"";
+    width: 100px;
+    height: 8px;
+    display: block;
+    background-color: rgb(240, 84, 84) ;
+    margin: auto;
+    border-radius: 50px;
+}
+.texte-section{
+    padding: 20px;
+    height: 100%;
+    width: 90%;
+    margin:10px auto 0;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    display: flex;
+    text-align: center;
+}
+footer{
+    padding: 20px 0 30px;
+    background-color: black;
+    color: white;
+}
+footer p{
+  text-align: center;
+  padding: 15px;
+}
+#menu-close-button{
+    display: none;
+}
+#menu-open-button{
+    display: none;
+}
+@media screen and (max-width:1024px) {
+    .navbar{
+        position: fixed;
+        left:-550px;
+        top: 0;
+        width:60%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding:100px;
+        background-color: white;
+        transition: 0.3s ease;
+    }
+    #ic{
+        position: absolute;
+        top: 10px;
+        right: 15px;
+    }
+    #menu-close-button{
+       display: block;
+       background: none;
+       border: none;
+       font-size: 20px;
+       cursor: pointer;
+    }
+    #menu-open-button{
+       display:block;
+       background: none;
+       border: none;
+       font-size: 20px;
+       cursor: pointer;
+    }
+    .texte-section{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
